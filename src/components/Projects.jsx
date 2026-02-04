@@ -12,7 +12,7 @@ const Projects = () => {
             achievement: 'Ranked Top 10 in our problem statement track out of 4,000+ teams, and Top 90 overall among 60,000+ teams in a National GenAI Hackathon. ',
             tech: ['React.js', 'Node.js', 'MongoDB', 'WebSocket', 'Firebase', 'Gemini AI'],
             links: {
-                live: 'https://zephyra.myprojectss.info/',
+                live: 'https://zephyra.shantanuprojects.in/',
                 github: null,
             },
             teamSize: 5,
@@ -25,7 +25,7 @@ const Projects = () => {
             description: 'A comprehensive MERN-based EdTech platform with course management, video lectures, progress tracking, wallet-based payments, secure auth with OTP verification, and 15+ RESTful APIs.',
             tech: ['React.js', 'Node.js', 'MongoDB', 'Express.js', 'JWT', 'Redux', 'Tailwind CSS'],
             links: {
-                live: 'https://eduvate.myprojectss.info/',
+                live: 'https://eduvate.shantanuprojects.in/',
                 github: null,
             },
             teamSize: 1,
@@ -63,7 +63,11 @@ const Projects = () => {
                     {projects.map((project, index) => (
                         <div
                             key={index}
-                            className="group bg-[#18181b] rounded-xl border border-[#27272a] hover:border-[#22d3ee]/50 transition-all duration-300 overflow-hidden card-hover"
+                            onClick={() => {
+                                const link = project.links.live || project.links.github;
+                                if (link) window.open(link, '_blank');
+                            }}
+                            className="group bg-[#18181b] rounded-xl border border-[#27272a] hover:border-[#22d3ee]/50 transition-all duration-300 overflow-hidden card-hover cursor-pointer"
                         >
                             {/* Project Image */}
                             {project.image && (
@@ -131,6 +135,7 @@ const Projects = () => {
                                             href={project.links.live}
                                             target="_blank"
                                             rel="noopener noreferrer"
+                                            onClick={(e) => e.stopPropagation()}
                                             className="flex items-center gap-2 font-mono text-sm text-[#a1a1aa] hover:text-[#22d3ee] transition-colors"
                                         >
                                             <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -144,6 +149,7 @@ const Projects = () => {
                                             href={project.links.github}
                                             target="_blank"
                                             rel="noopener noreferrer"
+                                            onClick={(e) => e.stopPropagation()}
                                             className="flex items-center gap-2 font-mono text-sm text-[#a1a1aa] hover:text-[#22d3ee] transition-colors"
                                         >
                                             <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
