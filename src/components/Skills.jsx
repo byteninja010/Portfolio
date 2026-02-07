@@ -68,8 +68,9 @@ const Skills = () => {
                     <h3 className="font-mono text-[#22d3ee] text-sm mb-8 text-center">// competitive_programming</h3>
                     <div className="grid grid-cols-3 gap-8 sm:gap-12">
                         <div className="text-center">
-                            <p className="font-mono text-2xl sm:text-3xl lg:text-4xl font-bold text-[#22d3ee]">1800+</p>
-                            <p className="text-[#a1a1aa] text-xs sm:text-sm mt-2">LeetCode Rating</p>
+                            <p className="font-mono text-2xl sm:text-3xl lg:text-4xl font-bold text-[#22d3ee]">1850+</p>
+                            <p className="text-[#a1a1aa] text-xs sm:text-sm mt-2">LeetCode Knight</p>
+                            <p className="text-[#22d3ee]/70 text-[10px] sm:text-xs mt-1">Top 5% Worldwide</p>
                         </div>
                         <div className="text-center">
                             <p className="font-mono text-2xl sm:text-3xl lg:text-4xl font-bold text-[#a78bfa]">1289</p>

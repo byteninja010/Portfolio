@@ -109,13 +109,13 @@ const Hero = () => {
 
                 {/* Tagline */}
                 <p className="text-base sm:text-lg text-[#71717a] fade-in" style={{ animationDelay: '0.3s' }}>
-                    CSE @ LNMIIT | Pupil @ Codeforces
+                    CSE @ LNMIIT | Knight @ LeetCode | Pupil @ Codeforces
                 </p>
 
                 {/* Brief Description */}
                 <p className="text-[#a1a1aa] text-sm sm:text-base max-w-xl mx-auto leading-relaxed fade-in text-center " style={{ animationDelay: '0.4s' }}>
                     Computer Science undergraduate with a strong foundation in data structures and algorithms.
-                    LeetCode rating <span className="text-[#22d3ee] font-mono">1800+</span> | Codeforces max <span className="text-[#22d3ee] font-mono">1289</span> |
+                    LeetCode Knight <span className="text-[#22d3ee] font-mono">1850+</span> | Codeforces max <span className="text-[#22d3ee] font-mono">1289</span> |
                     <span className="text-[#22d3ee] font-mono"> 1000+</span> problems solved.
                 </p>
 

@@ -23,8 +23,8 @@ const Navbar = () => {
     return (
         <nav
             className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${isScrolled
-                    ? 'bg-[#0a0a0a]/90 backdrop-blur-md border-b border-[#27272a]'
-                    : 'bg-transparent'
+                ? 'bg-[#0a0a0a]/90 backdrop-blur-md border-b border-[#27272a]'
+                : 'bg-transparent'
                 }`}
         >
             <div className="max-w-6xl mx-auto px-6 py-4">
@@ -49,7 +49,7 @@ const Navbar = () => {
                             </a>
                         ))}
                         <a
-                            href="https://drive.google.com/file/d/YOUR_RESUME_ID/view"
+                            href="https://drive.google.com/file/d/1MNuieHqsURxni7Pf2hZXeQ4Na5Sojxs_/view?usp=sharing"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="font-mono text-sm px-4 py-2 border border-[#22d3ee] text-[#22d3ee] rounded hover:bg-[#22d3ee]/10 transition-all"
@@ -103,7 +103,7 @@ const Navbar = () => {
                                 </a>
                             ))}
                             <a
-                                href="https://drive.google.com/file/d/YOUR_RESUME_ID/view"
+                                href="https://drive.google.com/file/d/1MNuieHqsURxni7Pf2hZXeQ4Na5Sojxs_/view?usp=sharing"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="font-mono text-sm px-4 py-2 border border-[#22d3ee] text-[#22d3ee] rounded hover:bg-[#22d3ee]/10 transition-all text-center"

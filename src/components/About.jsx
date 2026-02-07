@@ -2,7 +2,7 @@ const About = () => {
     const highlights = [
         { label: 'CGPA', value: '8.99', suffix: '/10' },
         { label: 'Problems Solved', value: '1000', suffix: '+' },
-        { label: 'LeetCode Rating', value: '1800', suffix: '+' },
+        { label: 'LeetCode Knight', value: '1850', suffix: '+' },
         { label: 'CF Max Rating', value: '1289', suffix: '' },
     ];
 
