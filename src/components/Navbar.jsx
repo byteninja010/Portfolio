@@ -1,8 +1,10 @@
 import { useState, useEffect } from 'react';
+import { useTheme } from '../context/ThemeContext';
 
 const Navbar = () => {
     const [isScrolled, setIsScrolled] = useState(false);
     const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+    const { theme, toggleTheme } = useTheme();
 
     useEffect(() => {
         const handleScroll = () => {
@@ -20,10 +22,25 @@ const Navbar = () => {
         { name: 'Contact', href: '#contact' },
     ];
 
+    // Sun icon for light mode, Moon icon for dark mode
+    const ThemeIcon = () => (
+        theme === 'dark' ? (
+            // Sun icon
+            <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+            </svg>
+        ) : (
+            // Moon icon
+            <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+            </svg>
+        )
+    );
+
     return (
         <nav
             className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${isScrolled
-                ? 'bg-[#0a0a0a]/90 backdrop-blur-md border-b border-[#27272a]'
+                ? 'bg-[var(--bg-primary)]/90 backdrop-blur-md border-b border-[var(--border)]'
                 : 'bg-transparent'
                 }`}
         >
@@ -32,7 +49,7 @@ const Navbar = () => {
                     {/* Logo */}
                     <a
                         href="#"
-                        className="font-mono text-xl font-bold text-[#22d3ee] hover:text-[#06b6d4] transition-colors"
+                        className="font-mono text-xl font-bold text-[var(--accent)] hover:text-[var(--accent-hover)] transition-colors"
                     >
                         &lt;SA /&gt;
                     </a>
@@ -43,60 +60,81 @@ const Navbar = () => {
                             <a
                                 key={link.name}
                                 href={link.href}
-                                className="font-mono text-sm text-[#a1a1aa] hover:text-[#22d3ee] transition-colors link-underline"
+                                className="font-mono text-sm text-[var(--text-secondary)] hover:text-[var(--accent)] transition-colors link-underline"
                             >
                                 {link.name}
                             </a>
                         ))}
+
+                        {/* Theme Toggle */}
+                        <button
+                            onClick={toggleTheme}
+                            className="p-2 text-[var(--text-secondary)] hover:text-[var(--accent)] transition-colors rounded-lg hover:bg-[var(--accent)]/10"
+                            aria-label="Toggle theme"
+                        >
+                            <ThemeIcon />
+                        </button>
+
                         <a
                             href="https://drive.google.com/file/d/1MNuieHqsURxni7Pf2hZXeQ4Na5Sojxs_/view?usp=sharing"
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="font-mono text-sm px-4 py-2 border border-[#22d3ee] text-[#22d3ee] rounded hover:bg-[#22d3ee]/10 transition-all"
+                            className="font-mono text-sm px-4 py-2 border border-[var(--accent)] text-[var(--accent)] rounded hover:bg-[var(--accent)]/10 transition-all"
                         >
                             Resume
                         </a>
                     </div>
 
                     {/* Mobile Menu Button */}
-                    <button
-                        className="md:hidden text-[#a1a1aa] hover:text-[#22d3ee] transition-colors"
-                        onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-                    >
-                        <svg
-                            className="w-6 h-6"
-                            fill="none"
-                            stroke="currentColor"
-                            viewBox="0 0 24 24"
+                    <div className="md:hidden flex items-center gap-4">
+                        {/* Theme Toggle (Mobile) */}
+                        <button
+                            onClick={toggleTheme}
+                            className="p-2 text-[var(--text-secondary)] hover:text-[var(--accent)] transition-colors"
+                            aria-label="Toggle theme"
                         >
-                            {isMobileMenuOpen ? (
-                                <path
-                                    strokeLinecap="round"
-                                    strokeLinejoin="round"
-                                    strokeWidth={2}
-                                    d="M6 18L18 6M6 6l12 12"
-                                />
-                            ) : (
-                                <path
-                                    strokeLinecap="round"
-                                    strokeLinejoin="round"
-                                    strokeWidth={2}
-                                    d="M4 6h16M4 12h16M4 18h16"
-                                />
-                            )}
-                        </svg>
-                    </button>
+                            <ThemeIcon />
+                        </button>
+
+                        <button
+                            className="text-[var(--text-secondary)] hover:text-[var(--accent)] transition-colors"
+                            onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+                        >
+                            <svg
+                                className="w-6 h-6"
+                                fill="none"
+                                stroke="currentColor"
+                                viewBox="0 0 24 24"
+                            >
+                                {isMobileMenuOpen ? (
+                                    <path
+                                        strokeLinecap="round"
+                                        strokeLinejoin="round"
+                                        strokeWidth={2}
+                                        d="M6 18L18 6M6 6l12 12"
+                                    />
+                                ) : (
+                                    <path
+                                        strokeLinecap="round"
+                                        strokeLinejoin="round"
+                                        strokeWidth={2}
+                                        d="M4 6h16M4 12h16M4 18h16"
+                                    />
+                                )}
+                            </svg>
+                        </button>
+                    </div>
                 </div>
 
                 {/* Mobile Menu */}
                 {isMobileMenuOpen && (
-                    <div className="md:hidden mt-4 pb-4 border-t border-[#27272a] pt-4">
+                    <div className="md:hidden mt-4 pb-4 border-t border-[var(--border)] pt-4">
                         <div className="flex flex-col gap-4">
                             {navLinks.map((link) => (
                                 <a
                                     key={link.name}
                                     href={link.href}
-                                    className="font-mono text-sm text-[#a1a1aa] hover:text-[#22d3ee] transition-colors"
+                                    className="font-mono text-sm text-[var(--text-secondary)] hover:text-[var(--accent)] transition-colors"
                                     onClick={() => setIsMobileMenuOpen(false)}
                                 >
                                     {link.name}
@@ -106,7 +144,7 @@ const Navbar = () => {
                                 href="https://drive.google.com/file/d/1MNuieHqsURxni7Pf2hZXeQ4Na5Sojxs_/view?usp=sharing"
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="font-mono text-sm px-4 py-2 border border-[#22d3ee] text-[#22d3ee] rounded hover:bg-[#22d3ee]/10 transition-all text-center"
+                                className="font-mono text-sm px-4 py-2 border border-[var(--accent)] text-[var(--accent)] rounded hover:bg-[var(--accent)]/10 transition-all text-center"
                             >
                                 Resume
                             </a>

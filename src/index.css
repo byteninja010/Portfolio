@@ -2,14 +2,15 @@
 @import "tailwindcss";
 
 /* CSS Variables */
-:root {
+:root,
+[data-theme="dark"] {
     --font-mono: 'JetBrains Mono', monospace;
     --font-sans: 'Inter', sans-serif;
 
     /* Dark theme colors */
     --bg-primary: #0a0a0a;
     --bg-secondary: #111111;
-    --bg-tertiary: #1a1a1a;
+    --bg-tertiary: #18181b;
     --text-primary: #fafafa;
     --text-secondary: #a1a1aa;
     --text-muted: #71717a;
@@ -17,6 +18,31 @@
     --accent-hover: #06b6d4;
     --border: #27272a;
     --card-bg: #18181b;
+    --gradient-start: rgba(34, 211, 238, 0.05);
+    --gradient-end: rgba(167, 139, 250, 0.05);
+}
+
+/* Light theme */
+[data-theme="light"] {
+    --bg-primary: #ffffff;
+    --bg-secondary: #f8fafc;
+    --bg-tertiary: #f1f5f9;
+    --text-primary: #0f172a;
+    --text-secondary: #475569;
+    --text-muted: #64748b;
+    --accent: #0891b2;
+    --accent-hover: #0e7490;
+    --border: #e2e8f0;
+    --card-bg: #ffffff;
+    --gradient-start: rgba(8, 145, 178, 0.08);
+    --gradient-end: rgba(124, 58, 237, 0.08);
+}
+
+/* Theme transition */
+*,
+*::before,
+*::after {
+    transition: background-color 0.3s ease, border-color 0.3s ease, color 0.2s ease;
 }
 
 *,

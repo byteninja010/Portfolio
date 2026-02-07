@@ -92,7 +92,7 @@ const Hero = () => {
         <section className="min-h-screen flex items-center justify-center">
             <div className="section-container text-center flex flex-col items-center gap-6">
                 {/* Greeting */}
-                <p className="font-mono text-[#22d3ee] text-base sm:text-lg fade-in">
+                <p className="font-mono text-[var(--accent)] text-base sm:text-lg fade-in">
                     Hi, my name is
                 </p>
 
@@ -102,21 +102,21 @@ const Hero = () => {
                 </h1>
 
                 {/* Typing Text */}
-                <div className="font-mono text-xl sm:text-2xl md:text-3xl text-[#a1a1aa] min-h-[40px] fade-in" style={{ animationDelay: '0.2s' }}>
+                <div className="font-mono text-xl sm:text-2xl md:text-3xl text-[var(--text-secondary)] min-h-[40px] fade-in" style={{ animationDelay: '0.2s' }}>
                     <span>{displayText}</span>
-                    <span className="text-[#22d3ee] cursor-blink">|</span>
+                    <span className="text-[var(--accent)] cursor-blink">|</span>
                 </div>
 
                 {/* Tagline */}
-                <p className="text-base sm:text-lg text-[#71717a] fade-in" style={{ animationDelay: '0.3s' }}>
+                <p className="text-base sm:text-lg text-[var(--text-muted)] fade-in" style={{ animationDelay: '0.3s' }}>
                     CSE @ LNMIIT | Knight @ LeetCode | Pupil @ Codeforces
                 </p>
 
                 {/* Brief Description */}
-                <p className="text-[#a1a1aa] text-sm sm:text-base max-w-xl mx-auto leading-relaxed fade-in text-center " style={{ animationDelay: '0.4s' }}>
+                <p className="text-[var(--text-secondary)] text-sm sm:text-base max-w-xl mx-auto leading-relaxed fade-in text-center " style={{ animationDelay: '0.4s' }}>
                     Computer Science undergraduate with a strong foundation in data structures and algorithms.
-                    LeetCode Knight <span className="text-[#22d3ee] font-mono">1850+</span> | Codeforces max <span className="text-[#22d3ee] font-mono">1289</span> |
-                    <span className="text-[#22d3ee] font-mono"> 1000+</span> problems solved.
+                    LeetCode Knight <span className="text-[var(--accent)] font-mono">1850+</span> | Codeforces max <span className="text-[var(--accent)] font-mono">1289</span> |
+                    <span className="text-[var(--accent)] font-mono"> 1000+</span> problems solved.
                 </p>
 
                 {/* Social Links */}
@@ -127,7 +127,7 @@ const Hero = () => {
                             href={link.url}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="text-[#71717a] hover:text-[#22d3ee] transition-all duration-300 hover:scale-110"
+                            className="text-[var(--text-muted)] hover:text-[var(--accent)] transition-all duration-300 hover:scale-110"
                             title={link.name}
                         >
                             {link.icon}
@@ -139,7 +139,7 @@ const Hero = () => {
                 <div className="fade-in" style={{ animationDelay: '0.6s' }}>
                     <a
                         href="#projects"
-                        className="inline-flex items-center gap-2 font-mono text-sm sm:text-base px-6 sm:px-8 py-3 bg-transparent border-2 border-[#22d3ee] text-[#22d3ee] rounded-lg hover:bg-[#22d3ee]/10 transition-all duration-300"
+                        className="inline-flex items-center gap-2 font-mono text-sm sm:text-base px-6 sm:px-8 py-3 bg-transparent border-2 border-[var(--accent)] text-[var(--accent)] rounded-lg hover:bg-[var(--accent)]/10 transition-all duration-300"
                     >
                         View My Work
                         <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">

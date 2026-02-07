@@ -29,13 +29,13 @@ const Experience = () => {
     ];
 
     return (
-        <section id="experience" className="py-16 sm:py-20 lg:py-24 bg-[#111111]/50">
+        <section id="experience" className="py-16 sm:py-20 lg:py-24 bg-[var(--bg-secondary)]/50">
             <div className="section-container">
                 {/* Section Header */}
                 <div className="flex items-center gap-4 mb-12 sm:mb-16">
-                    <span className="font-mono text-[#22d3ee] text-base sm:text-lg">04.</span>
-                    <h2 className="text-2xl sm:text-3xl font-bold text-[#fafafa]">Experience</h2>
-                    <div className="flex-1 h-px bg-[#27272a]"></div>
+                    <span className="font-mono text-[var(--accent)] text-base sm:text-lg">04.</span>
+                    <h2 className="text-2xl sm:text-3xl font-bold text-[var(--text-primary)]">Experience</h2>
+                    <div className="flex-1 h-px bg-[var(--border)]"></div>
                 </div>
 
                 {/* Experience List */}
@@ -43,7 +43,7 @@ const Experience = () => {
                     {experiences.map((exp, index) => (
                         <div
                             key={index}
-                            className="p-6 sm:p-8 bg-[#18181b] rounded-xl border border-[#27272a] card-hover"
+                            className="p-6 sm:p-8 bg-[var(--card-bg)] rounded-xl border border-[var(--border)] card-hover"
                         >
                             {/* Header */}
                             <div className="flex flex-wrap items-start justify-between gap-4 mb-5">
@@ -54,10 +54,10 @@ const Experience = () => {
                                         }`}>
                                         {exp.type === 'internship' ? 'Internship' : 'Academic Role'}
                                     </span>
-                                    <h3 className="text-xl font-bold text-[#fafafa]">{exp.title}</h3>
-                                    <p className="font-mono text-[#22d3ee] mt-1">{exp.company}</p>
+                                    <h3 className="text-xl font-bold text-[var(--text-primary)]">{exp.title}</h3>
+                                    <p className="font-mono text-[var(--accent)] mt-1">{exp.company}</p>
                                 </div>
-                                <p className="font-mono text-sm text-[#71717a]">
+                                <p className="font-mono text-sm text-[var(--text-muted)]">
                                     {exp.period} • {exp.location}
                                 </p>
                             </div>
@@ -65,8 +65,8 @@ const Experience = () => {
                             {/* Description */}
                             <ul className="space-y-3 mb-6">
                                 {exp.description.map((item, itemIndex) => (
-                                    <li key={itemIndex} className="flex items-start gap-3 text-[#a1a1aa]">
-                                        <span className="text-[#22d3ee] mt-1.5 flex-shrink-0">▹</span>
+                                    <li key={itemIndex} className="flex items-start gap-3 text-[var(--text-secondary)]">
+                                        <span className="text-[var(--accent)] mt-1.5 flex-shrink-0">▹</span>
                                         <span>{item}</span>
                                     </li>
                                 ))}
@@ -77,7 +77,7 @@ const Experience = () => {
                                 {exp.tech.map((tech, techIndex) => (
                                     <span
                                         key={techIndex}
-                                        className="font-mono text-xs px-3 py-1.5 bg-[#0a0a0a] text-[#71717a] rounded-lg border border-[#27272a]"
+                                        className="font-mono text-xs px-3 py-1.5 bg-[var(--bg-primary)] text-[var(--text-muted)] rounded-lg border border-[var(--border)]"
                                     >
                                         {tech}
                                     </span>

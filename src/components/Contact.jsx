@@ -57,9 +57,9 @@ const Contact = () => {
             <div className="section-container">
                 {/* Section Header */}
                 <div className="text-center mb-12 sm:mb-16">
-                    <span className="font-mono text-[#22d3ee] text-base sm:text-lg">05.</span>
-                    <h2 className="text-3xl sm:text-4xl font-bold text-[#fafafa] mt-4 mb-6">Get In Touch</h2>
-                    <p className="text-[#a1a1aa] max-w-lg mx-auto text-center">
+                    <span className="font-mono text-[var(--accent)] text-base sm:text-lg">05.</span>
+                    <h2 className="text-3xl sm:text-4xl font-bold text-[var(--text-primary)] mt-4 mb-6">Get In Touch</h2>
+                    <p className="text-[var(--text-secondary)] max-w-lg mx-auto text-center">
                         I'm currently looking for new opportunities and my inbox is always open.
                         Whether you have a question or just want to say hi, I'll try my best to get back to you!
                     </p>
@@ -73,15 +73,15 @@ const Contact = () => {
                             href={link.href}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="group p-5 sm:p-6 bg-[#18181b] rounded-xl border border-[#27272a] hover:border-[#22d3ee]/50 transition-all duration-300 card-hover"
+                            className="group p-5 sm:p-6 bg-[var(--card-bg)] rounded-xl border border-[var(--border)] hover:border-[var(--accent)]/50 transition-all duration-300 card-hover"
                         >
                             <div className="flex items-center gap-4">
-                                <div className="text-[#71717a] group-hover:text-[#22d3ee] transition-colors flex-shrink-0">
+                                <div className="text-[var(--text-muted)] group-hover:text-[var(--accent)] transition-colors flex-shrink-0">
                                     {link.icon}
                                 </div>
                                 <div className="min-w-0">
-                                    <p className="font-mono text-xs text-[#71717a] mb-1">{link.name}</p>
-                                    <p className="text-sm text-[#a1a1aa] group-hover:text-[#fafafa] transition-colors truncate">
+                                    <p className="font-mono text-xs text-[var(--text-muted)] mb-1">{link.name}</p>
+                                    <p className="text-sm text-[var(--text-secondary)] group-hover:text-[var(--text-primary)] transition-colors truncate">
                                         {link.value}
                                     </p>
                                 </div>
@@ -94,7 +94,7 @@ const Contact = () => {
                 <div className="text-center">
                     <a
                         href="mailto:shantanu10agrawal@gmail.com"
-                        className="inline-flex items-center gap-2 font-mono text-sm sm:text-base px-8 py-4 bg-transparent border-2 border-[#22d3ee] text-[#22d3ee] rounded-lg hover:bg-[#22d3ee]/10 transition-all duration-300"
+                        className="inline-flex items-center gap-2 font-mono text-sm sm:text-base px-8 py-4 bg-transparent border-2 border-[var(--accent)] text-[var(--accent)] rounded-lg hover:bg-[var(--accent)]/10 transition-all duration-300"
                     >
                         Say Hello
                         <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
