@@ -1,8 +1,8 @@
 const About = () => {
     const highlights = [
-        { label: 'CGPA', value: '8.99', suffix: '/10' },
-        { label: 'Problems Solved', value: '1000', suffix: '+' },
-        { label: 'LeetCode Knight', value: '1850', suffix: '+' },
+        { label: 'CGPA', value: '8.97', suffix: '/10' },
+        { label: 'Problems Solved', value: '1500', suffix: '+' },
+        { label: 'LeetCode Knight', value: '2000', suffix: '+' },
         { label: 'CF Max Rating', value: '1289', suffix: '' },
     ];
 
@@ -41,8 +41,9 @@ const About = () => {
 
                         <p className="text-[var(--text-secondary)] leading-relaxed">
                             Currently, I'm focused on building impactful projects and participating in hackathons.
-                            My most recent project <span className="text-[var(--text-primary)]">Zephyra</span> achieved{' '}
-                            <span className="text-[var(--accent)]">Top 10 in my problem statement</span> in a national GenAI hackathon.
+                            My most recent project <span className="text-[var(--text-primary)]">CodeChronicle</span> is an{' '}
+                            <span className="text-[var(--accent)]">AI-powered VS Code extension</span> published on the Marketplace with 1,800+ installs,
+                            and I ranked Top 350/60,000+ in an AWS Hackathon.
                         </p>
 
                         {/* Education */}
@@ -51,7 +52,7 @@ const About = () => {
                             <div>
                                 <p className="text-[var(--text-primary)] font-medium">B.Tech in Computer Science & Engineering</p>
                                 <p className="text-[var(--text-secondary)] text-sm mt-1">LNM Institute of Information Technology, Jaipur</p>
-                                <p className="font-mono text-[var(--text-muted)] text-sm mt-1">2023 - 2027 | CGPA: 8.99/10</p>
+                                <p className="font-mono text-[var(--text-muted)] text-sm mt-1">2023 - 2027 | CGPA: 8.97/10</p>
                             </div>
                         </div>
                     </div>
@@ -89,15 +90,15 @@ const About = () => {
                             <ul className="space-y-4">
                                 <li className="flex items-start gap-3 text-sm text-[var(--text-secondary)]">
                                     <span className="text-[var(--accent)] mt-0.5 flex-shrink-0">▹</span>
-                                    <span>Top 105/65,000+ in Google Solution Challenge</span>
+                                    <span>Top 10 out of 60,000+ teams in Google Gen AI Exchange Hackathon</span>
                                 </li>
                                 <li className="flex items-start gap-3 text-sm text-[var(--text-secondary)]">
                                     <span className="text-[var(--accent)] mt-0.5 flex-shrink-0">▹</span>
-                                    <span>Top 90/60,000+ in GenAI Hackathon</span>
+                                    <span>Top 105 out of 65,000+ teams in GDSC On-Campus Solution Challenge</span>
                                 </li>
                                 <li className="flex items-start gap-3 text-sm text-[var(--text-secondary)]">
                                     <span className="text-[var(--accent)] mt-0.5 flex-shrink-0">▹</span>
-                                    <span>Pupil on Codeforces (Max 1289)</span>
+                                    <span>Top 1.4% global rank (636/45,000+) in LeetCode Weekly Contest 518</span>
                                 </li>
                             </ul>
                         </div>

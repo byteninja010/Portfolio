@@ -1,14 +1,14 @@
 const Experience = () => {
     const experiences = [
         {
-            title: 'Full Stack Developer Intern',
+            title: 'Software Developer Intern',
             company: 'Upvalue Tech Private Limited',
             location: 'Remote',
             period: 'Jun 2025 - Jul 2025',
             description: [
-                'Developed a full-stack platform to analyze investment opportunities across 70+ companies, enabling data-driven comparison and filtering',
-                'Built modular, reusable UI components and interactive dashboards using React and Tailwind CSS',
-                'Designed and implemented REST APIs and data models using Node.js and MongoDB to efficiently manage financial data and complex filters',
+                'Engineered a full-stack investment MVP for 70+ companies, automating financial workflows',
+                'Implemented RBAC supporting 3+ user roles, enabling secure and structured multi-user access control',
+                'Co-developed an LLM-powered data verification agent, improving validation speed by 40%',
             ],
             tech: ['React.js', 'Node.js', 'MongoDB', 'Express.js', 'JavaScript', 'Tailwind CSS'],
             type: 'internship',

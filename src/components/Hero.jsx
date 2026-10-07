@@ -115,8 +115,8 @@ const Hero = () => {
                 {/* Brief Description */}
                 <p className="text-[var(--text-secondary)] text-sm sm:text-base max-w-xl mx-auto leading-relaxed fade-in text-center " style={{ animationDelay: '0.4s' }}>
                     Computer Science undergraduate with a strong foundation in data structures and algorithms.
-                    LeetCode Knight <span className="text-[var(--accent)] font-mono">1850+</span> | Codeforces max <span className="text-[var(--accent)] font-mono">1289</span> |
-                    <span className="text-[var(--accent)] font-mono"> 1000+</span> problems solved.
+                    LeetCode Knight <span className="text-[var(--accent)] font-mono">2000+</span> | Codeforces max <span className="text-[var(--accent)] font-mono">1289</span> |
+                    <span className="text-[var(--accent)] font-mono"> 1500+</span> problems solved.
                 </p>
 
                 {/* Social Links */}

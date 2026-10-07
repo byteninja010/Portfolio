@@ -76,7 +76,7 @@ const Navbar = () => {
                         </button>
 
                         <a
-                            href="https://drive.google.com/file/d/1MNuieHqsURxni7Pf2hZXeQ4Na5Sojxs_/view?usp=sharing"
+                            href="https://drive.google.com/file/d/13hhW31rhU-z4O99UsAPpM8vBo9bdsRlK/view?usp=sharing"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="font-mono text-sm px-4 py-2 border border-[var(--accent)] text-[var(--accent)] rounded hover:bg-[var(--accent)]/10 transition-all"
@@ -141,7 +141,7 @@ const Navbar = () => {
                                 </a>
                             ))}
                             <a
-                                href="https://drive.google.com/file/d/1MNuieHqsURxni7Pf2hZXeQ4Na5Sojxs_/view?usp=sharing"
+                                href="https://drive.google.com/file/d/13hhW31rhU-z4O99UsAPpM8vBo9bdsRlK/view?usp=sharing"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="font-mono text-sm px-4 py-2 border border-[var(--accent)] text-[var(--accent)] rounded hover:bg-[var(--accent)]/10 transition-all text-center"

@@ -3,7 +3,7 @@ const Skills = () => {
         {
             title: 'Languages',
             icon: '{ }',
-            skills: ['JavaScript', 'C++', 'Python', 'C'],
+            skills: ['C++', 'JavaScript', 'TypeScript', 'Python', 'Java', 'C'],
         },
         {
             title: 'Frontend',
@@ -18,12 +18,17 @@ const Skills = () => {
         {
             title: 'Database',
             icon: '(db)',
-            skills: ['MongoDB', 'MySQL', 'Firebase'],
+            skills: ['MongoDB', 'MySQL', 'Prisma', 'DynamoDB', 'Firebase'],
         },
         {
-            title: 'Tools & Others',
+            title: 'AI & ML',
+            icon: '⚡',
+            skills: ['LangChain', 'LangGraph', 'Gemini API', 'RAG'],
+        },
+        {
+            title: 'Tools & Platforms',
             icon: '>>',
-            skills: ['Git/GitHub', 'WebSocket', 'GCP', 'Gemini API'],
+            skills: ['Git/GitHub', 'AWS', 'GCP', 'Vercel', 'WebSocket'],
         },
     ];
 
@@ -68,16 +73,16 @@ const Skills = () => {
                     <h3 className="font-mono text-[var(--accent)] text-sm mb-8 text-center">// competitive_programming</h3>
                     <div className="grid grid-cols-3 gap-8 sm:gap-12">
                         <div className="text-center">
-                            <p className="font-mono text-2xl sm:text-3xl lg:text-4xl font-bold text-[var(--accent)]">1850+</p>
+                            <p className="font-mono text-2xl sm:text-3xl lg:text-4xl font-bold text-[var(--accent)]">2000+</p>
                             <p className="text-[var(--text-secondary)] text-xs sm:text-sm mt-2">LeetCode Knight</p>
-                            <p className="text-[var(--accent)]/70 text-[10px] sm:text-xs mt-1">Top 5% Worldwide</p>
+                            <p className="text-[var(--accent)]/70 text-[10px] sm:text-xs mt-1">Top 3% Worldwide</p>
                         </div>
                         <div className="text-center">
                             <p className="font-mono text-2xl sm:text-3xl lg:text-4xl font-bold text-[#a78bfa]">1289</p>
                             <p className="text-[var(--text-secondary)] text-xs sm:text-sm mt-2">Codeforces Max</p>
                         </div>
                         <div className="text-center">
-                            <p className="font-mono text-2xl sm:text-3xl lg:text-4xl font-bold text-[#f472b6]">1000+</p>
+                            <p className="font-mono text-2xl sm:text-3xl lg:text-4xl font-bold text-[#f472b6]">1500+</p>
                             <p className="text-[var(--text-secondary)] text-xs sm:text-sm mt-2">Problems Solved</p>
                         </div>
                     </div>

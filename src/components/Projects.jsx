@@ -1,4 +1,6 @@
 // Import project images
+import CodeChronicleImg from '../assets/CodeChronicle.png';
+import InvestraImg from '../assets/Investra.png';
 import ZephyraImg from '../assets/Zephyra.png';
 import EduvateImg from '../assets/Eduvate.png';
 import CropGenesisImg from '../assets/CropGenesis.png';
@@ -6,10 +8,37 @@ import CropGenesisImg from '../assets/CropGenesis.png';
 const Projects = () => {
     const projects = [
         {
+            title: 'CodeChronicle',
+            subtitle: 'AI-Powered VS Code Extension',
+            description: 'Published VS Code extension on Marketplace, Kiro, and Antigravity reaching 1,800+ installs. Built AWS serverless backend using Lambda, API Gateway, and DynamoDB with Bedrock AI models. Visualized dependency graphs via Cytoscape.js.',
+            achievement: 'Ranked Top 350/60,000+ in AWS Hackathon',
+            tech: ['React', 'AWS Bedrock', 'Lambda', 'DynamoDB', 'Cytoscape.js', 'VS Code Extension API'],
+            links: {
+                live: 'https://codechronicle-seven.vercel.app/',
+                github: null,
+            },
+            teamSize: 1,
+            image: CodeChronicleImg,
+            isLightMode: false,
+        },
+        {
+            title: 'Investra',
+            subtitle: 'Multi-Agent AI Investment Advisor',
+            description: 'Developed a 6-agent LangGraph workflow with parallel execution for AI portfolio analysis. Built a FastAPI + React app with real-time SSE streaming of live agent progress updates. Integrated ChromaDB RAG, yfinance & Tavily API to generate grounded investment strategies.',
+            tech: ['FastAPI', 'LangGraph', 'LangChain', 'React', 'Agentic AI', 'RAG'],
+            links: {
+                live: 'https://investra.shantanuprojects.in/',
+                github: null,
+            },
+            teamSize: 1,
+            image: InvestraImg,
+            isLightMode: false,
+        },
+        {
             title: 'Zephyra',
             subtitle: 'Mental Wellness Platform For Youth',
             description: 'A MERN-based youth mental wellness platform with Gemini-powered AI chat, guided sessions, anonymous login, mood tracking, reflections, and AI-personalized session ambience.',
-            achievement: 'Ranked Top 10 in our problem statement track out of 4,000+ teams, and Top 90 overall among 60,000+ teams in a National GenAI Hackathon. ',
+            achievement: 'Ranked Top 10 out of 60,000+ teams in Google Gen AI Exchange Hackathon',
             tech: ['React.js', 'Node.js', 'MongoDB', 'WebSocket', 'Firebase', 'Gemini AI'],
             links: {
                 live: 'https://zephyra.shantanuprojects.in/',
